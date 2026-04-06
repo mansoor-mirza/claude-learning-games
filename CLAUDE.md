@@ -13,7 +13,7 @@ open tictactoe.html
 
 ## Git workflow
 
-Every code change must be committed with a clean message and pushed to GitHub:
+**Commit and push after every meaningful unit of work** — a feature added, a bug fixed, a refactor completed. Never leave work uncommitted at the end of a task. The goal is that the GitHub history always reflects a working, recoverable state.
 
 ```bash
 git add <file>
@@ -26,6 +26,11 @@ git push
 ```
 
 Remote: `https://github.com/mansoor-mirza/claude-learning-games`
+
+Commit message rules:
+- First line: short imperative phrase (e.g. `Add shield power-up to shooter`, not `Added` or `Adding`)
+- Add bullet details only when the summary alone would be ambiguous
+- Always include the `Co-Authored-By` trailer
 
 ## Project structure
 
